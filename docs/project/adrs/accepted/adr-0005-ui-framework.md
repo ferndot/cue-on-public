@@ -22,7 +22,7 @@ Design notes:
 
 ## Alternatives considered
 
-- Qt via cxx-qt: fallback only. It is adopted only if table performance or memory on macOS fails. Its licence must be checked against ADR-0011 first.
+- Qt via cxx-qt: fallback only. It is adopted only if table performance or memory on macOS fails.
 
 ## Consequences
 

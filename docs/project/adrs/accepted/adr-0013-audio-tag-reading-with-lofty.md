@@ -12,12 +12,12 @@ Scanning a folder must read title, artist and duration from MP3, FLAC, WAV, AIFF
 
 ## Decision
 
-Use `lofty` (MIT OR Apache-2.0) in the `cue-on-fs` adapter only, behind the `FolderScanner` port. The domain and application crates never depend on it. Files that `lofty` cannot parse are reported as skipped, not as errors.
+Use `lofty` in the `cue-on-fs` adapter only, behind the `FolderScanner` port. The domain and application crates never depend on it. Files that `lofty` cannot parse are reported as skipped, not as errors.
 
 ## Alternatives considered
 
 - `id3`, `metaflac`, `mp4ameta`: one crate per format. Narrower, but more glue code.
-- Shelling out to ffprobe: adds an external runtime dependency and a licence surface.
+- Shelling out to ffprobe: adds an external runtime dependency.
 
 ## Consequences
 

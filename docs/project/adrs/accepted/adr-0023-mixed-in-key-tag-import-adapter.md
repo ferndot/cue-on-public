@@ -34,6 +34,6 @@ MIK writes to placements chosen by the user: key, tempo and energy into a custom
 
 ## Enforcement
 
-- The adapter lives in `crates/cue-on-fs`, or in a new adapter crate. It depends on the feature port, and the feature port does not depend on it.
+- The adapter lives in `crates/cue-on-fs`, or in a new adapter crate. It depends on the feature port, never the reverse.
 - Tests use fixture files tagged by MIK. The mapping rules are pinned by those tests.
 - No write path to audio files is added by this ADR. The safety model (ADR-0012) is unaffected.

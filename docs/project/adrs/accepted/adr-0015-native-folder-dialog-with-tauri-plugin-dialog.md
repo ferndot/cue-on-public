@@ -12,7 +12,7 @@ Users add music source folders by typing a path. They should be able to pick a f
 
 ## Decision
 
-- Use the official `tauri-plugin-dialog` (MIT OR Apache-2.0) in `cue-on-desktop` only, the Tauri driving adapter (ADR-0005).
+- Use the official `tauri-plugin-dialog` in `cue-on-desktop` only, the Tauri driving adapter (ADR-0005).
 - Grant the capability `dialog:allow-open` to the main window.
 - The frontend calls `plugin:dialog|open` through the existing `invoke` wrapper, so no npm package is added.
 - Chosen folders are re-read through the existing `scan_folder` command at startup and when a folder is added. Changes on disk are handled by the folder watcher (ADR-0016).

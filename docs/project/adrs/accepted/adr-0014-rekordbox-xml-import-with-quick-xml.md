@@ -12,7 +12,7 @@ Users import tracks and markers from a Rekordbox XML export. ADR-0003 places DJ 
 
 ## Decision
 
-- Add `quick-xml` (MIT) to the new adapter crate `cue-on-rekordbox-xml` only. `arch-check` bans it for the domain and app, and `deny.toml` restricts it to that crate.
+- Add `quick-xml` to the new adapter crate `cue-on-rekordbox-xml` only. `arch-check` bans it for the domain and app, and `deny.toml` restricts it to that crate.
 - Define the `MarkerSource` port and the `import_markers` use case in `cue-on-app`. The adapter implements `MarkerSource` and returns canonical markers. The vendor text of each time is kept in `Position.raw_native`.
 - Mapping: Type 0 with Num -1 is a memory cue. Type 0 with Num 0 or higher is a hot cue. Type 4 is a loop: Num -1 is a memory loop, and Num 0 or higher is a hot loop.
 - Add the event type `MarkersImported` (schema_ver 1) alongside `TrackDiscovered`, in the track's stream (ADR-0007). The payload JSON is built in `cue-on-store-sqlite`.

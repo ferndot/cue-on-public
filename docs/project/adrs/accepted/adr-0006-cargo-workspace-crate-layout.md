@@ -37,4 +37,4 @@ Bounded contexts (library, analysis, cueing, strategy, integration) are modules 
 - The domain depends on no workspace crate. The app depends only on the domain.
 - Neither the domain nor the app may reach a listed I/O crate, directly or transitively.
 - The UI crate may not depend on driven adapters.
-- These rules are checked by the `arch-check` test, which runs under `cargo test`. `cargo-deny` enforces licences and advisories (ADR-0011).
+- These rules are checked by the `arch-check` test, which runs under `cargo test`. `cargo-deny` enforces the dependency policy (ADR-0011) and advisories.

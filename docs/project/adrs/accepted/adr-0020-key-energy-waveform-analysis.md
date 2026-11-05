@@ -21,7 +21,7 @@ The library table and track view need a musical key, an energy score and a wavef
 
 ## Alternatives considered
 
-- Essentia or libkeyfinder: GPL or AGPL, see ADR-0019.
+- Essentia or libKeyFinder as in-process libraries: see ADR-0019.
 - Sidecar waveform files: more code (paths, cleanup, atomic writes) for no gain at this size.
 
 ## Consequences
