@@ -1,0 +1,3 @@
+rekordbox-xml:1 | Some("Self closing, no children") | Some("X") | 10000ms | unsupported=0
+rekordbox-xml:2 | Some("Grid only") | Some("X") | 200000ms | unsupported=0
+rekordbox-xml:3 | Some("Open and close, empty") | None | 0ms | unsupported=0

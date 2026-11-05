@@ -1,0 +1,5 @@
+C:/Music/22. 盾.flac | Some("Tom & Jerry <remix> \"edit\"") | Some("Björk / 盾") | 0ms | unsupported=0
+  HotCue slot=Some(0) start=2000000 end=None color=Some((255, 0, 255)) label="Drop & build \"1\"" raw=Some("2.000")
+  HotCue slot=Some(1) start=4000000 end=None color=None label="日本語 ラベル" raw=Some("4.000")
+  MemoryCue slot=None start=6000000 end=None color=None label="emoji 🎧 <>" raw=Some("6.000")
+  HotCue slot=Some(2) start=8000000 end=None color=None label="a\nb" raw=Some("8.000")

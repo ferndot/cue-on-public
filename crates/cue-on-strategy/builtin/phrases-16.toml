@@ -1,0 +1,33 @@
+# Hot cues on bars 1, 17, 33 and 49 counted from the first downbeat.
+schema_version = 1
+id = "builtin.phrases-16"
+version = 1
+name = "Phrases 16"
+
+[[rule]]
+id = "bar-1"
+anchor = "first_downbeat"
+offset_bars = 0
+kind = "hot_cue"
+slot = 0
+
+[[rule]]
+id = "bar-17"
+anchor = "first_downbeat"
+offset_bars = 16
+kind = "hot_cue"
+slot = 1
+
+[[rule]]
+id = "bar-33"
+anchor = "first_downbeat"
+offset_bars = 32
+kind = "hot_cue"
+slot = 2
+
+[[rule]]
+id = "bar-49"
+anchor = "first_downbeat"
+offset_bars = 48
+kind = "hot_cue"
+slot = 3

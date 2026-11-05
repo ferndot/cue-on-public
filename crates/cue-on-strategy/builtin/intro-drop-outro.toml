@@ -1,0 +1,26 @@
+# Hot cues on bars 1, 33 and 97 from the first downbeat; fixed positions until structure anchors exist (ADR-0009).
+schema_version = 1
+id = "builtin.intro-drop-outro"
+version = 1
+name = "Intro, drop, outro"
+
+[[rule]]
+id = "bar-1"
+anchor = "first_downbeat"
+offset_bars = 0
+kind = "hot_cue"
+slot = 0
+
+[[rule]]
+id = "bar-33"
+anchor = "first_downbeat"
+offset_bars = 32
+kind = "hot_cue"
+slot = 1
+
+[[rule]]
+id = "bar-97"
+anchor = "first_downbeat"
+offset_bars = 96
+kind = "hot_cue"
+slot = 2

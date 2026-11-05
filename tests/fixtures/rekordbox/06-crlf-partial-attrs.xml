@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DJ_PLAYLISTS Version="1.0.0">
+  <PRODUCT Name="rekordbox" Version="6.8.5" Company="AlphaTheta"/>
+  <COLLECTION Entries="2">
+    <TRACK TrackID="6" Name="CRLF, partial colour, missing Num/Name">
+      <TEMPO Inizio="0.000" Bpm="128.00" Metro="4/4" Battito="1"/>
+      <POSITION_MARK Type="0" Start="5.000"/>
+      <POSITION_MARK Name="red only" Type="0" Start="6.000" Num="0" Red="255"/>
+      <POSITION_MARK Name="" Type="4" Start="8.000" End="16.000"/>
+    </TRACK>
+    <TRACK TrackID="7" Name="Second">
+      <POSITION_MARK Name="b" Type="0" Start="1.500" Num="3" Red="0" Green="0" Blue="0"/>
+    </TRACK>
+  </COLLECTION>
+</DJ_PLAYLISTS>

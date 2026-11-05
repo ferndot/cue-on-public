@@ -1,0 +1,18 @@
+# A hot cue on the first downbeat and a memory cue 32 bars before the end of the track.
+schema_version = 1
+id = "builtin.mix-points"
+version = 1
+name = "Mix points"
+
+[[rule]]
+id = "start"
+anchor = "first_downbeat"
+offset_bars = 0
+kind = "hot_cue"
+slot = 0
+
+[[rule]]
+id = "outro"
+anchor = "track_end"
+offset_bars = -32
+kind = "memory_cue"

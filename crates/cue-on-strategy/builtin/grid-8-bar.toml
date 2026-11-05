@@ -1,0 +1,61 @@
+# Hot cues every 8 bars on bars 1 to 57.
+schema_version = 1
+id = "builtin.grid-8-bar"
+version = 1
+name = "8-bar grid"
+
+[[rule]]
+id = "bar-1"
+anchor = "first_downbeat"
+offset_bars = 0
+kind = "hot_cue"
+slot = 0
+
+[[rule]]
+id = "bar-9"
+anchor = "first_downbeat"
+offset_bars = 8
+kind = "hot_cue"
+slot = 1
+
+[[rule]]
+id = "bar-17"
+anchor = "first_downbeat"
+offset_bars = 16
+kind = "hot_cue"
+slot = 2
+
+[[rule]]
+id = "bar-25"
+anchor = "first_downbeat"
+offset_bars = 24
+kind = "hot_cue"
+slot = 3
+
+[[rule]]
+id = "bar-33"
+anchor = "first_downbeat"
+offset_bars = 32
+kind = "hot_cue"
+slot = 4
+
+[[rule]]
+id = "bar-41"
+anchor = "first_downbeat"
+offset_bars = 40
+kind = "hot_cue"
+slot = 5
+
+[[rule]]
+id = "bar-49"
+anchor = "first_downbeat"
+offset_bars = 48
+kind = "hot_cue"
+slot = 6
+
+[[rule]]
+id = "bar-57"
+anchor = "first_downbeat"
+offset_bars = 56
+kind = "hot_cue"
+slot = 7

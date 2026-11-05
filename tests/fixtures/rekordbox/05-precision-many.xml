@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DJ_PLAYLISTS Version="1.0.0">
+  <PRODUCT Name="rekordbox" Version="6.8.5" Company="AlphaTheta"/>
+  <COLLECTION Entries="1">
+    <TRACK TrackID="5" Name="Precision and slots" TotalTime="7201" SampleRate="48000">
+      <TEMPO Inizio="0.000" Bpm="90.00" Metro="3/4" Battito="1"/>
+      <POSITION_MARK Name="" Type="0" Start="0" Num="0"/>
+      <POSITION_MARK Name="" Type="0" Start="10.5" Num="1"/>
+      <POSITION_MARK Name="" Type="0" Start="12.386592" Num="2"/>
+      <POSITION_MARK Name="" Type="0" Start="7200.123456" Num="3"/>
+      <POSITION_MARK Name="" Type="0" Start="0.0005" Num="4"/>
+      <POSITION_MARK Name="" Type="0" Start="0.9999999" Num="5"/>
+      <POSITION_MARK Name="" Type="0" Start="1.250000" Num="6"/>
+      <POSITION_MARK Name="" Type="0" Start="2.000" Num="7"/>
+      <POSITION_MARK Name="" Type="0" Start="3.000" Num="8"/>
+      <POSITION_MARK Name="" Type="0" Start="4.000" Num="9"/>
+      <POSITION_MARK Name="" Type="0" Start="5.000" Num="15"/>
+      <POSITION_MARK Name="" Type="0" Start="-0.020" Num="-1"/>
+      <POSITION_MARK Name="" Type="4" Start="100.000" End="100.001" Num="0"/>
+      <POSITION_MARK Name="" Type="4" Start="1.0E1" End="1.1E1" Num="-1"/>
+    </TRACK>
+  </COLLECTION>
+</DJ_PLAYLISTS>

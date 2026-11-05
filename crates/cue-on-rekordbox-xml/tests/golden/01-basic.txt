@@ -1,0 +1,6 @@
+C:/Music/synthetic-one.mp3 | Some("Synthetic Track One") | Some("CueOn Fixtures") | 300000ms | unsupported=0
+  MemoryCue slot=None start=25000 end=None color=None label="" raw=Some("0.025")
+  HotCue slot=Some(0) start=15025000 end=None color=Some((40, 226, 20)) label="Intro" raw=Some("15.025")
+  HotCue slot=Some(1) start=61900000 end=None color=Some((255, 55, 0)) label="Drop" raw=Some("61.900")
+  Loop slot=None start=120150000 end=Some(127650000) color=None label="" raw=Some("120.150")
+  Loop slot=Some(2) start=180000000 end=Some(184688000) color=Some((48, 90, 255)) label="Loop A" raw=Some("180.000")

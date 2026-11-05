@@ -1,0 +1,30 @@
+[package]
+name = "cue-on-cli"
+version = "0.0.0"
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+cue-on-app.workspace = true
+cue-on-domain.workspace = true
+cue-on-fs.workspace = true
+cue-on-rekordbox-xml.workspace = true
+cue-on-strategy.workspace = true
+cue-on-process.workspace = true
+cue-on-store-sqlite.workspace = true
+
+[[bin]]
+name = "cue-on"
+path = "src/main.rs"
+
+[[test]]
+name = "cucumber"
+harness = false
+
+[dev-dependencies]
+cucumber = "0.23.0"
+futures = "0.3.34"

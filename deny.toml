@@ -1,0 +1,17 @@
+[graph]
+all-features = true
+
+[licenses]
+allow = ["MIT", "Apache-2.0", "MPL-2.0", "BSD-3-Clause", "ISC", "Unicode-3.0", "CC0-1.0"]
+
+[bans]
+multiple-versions = "warn"
+# Third-party I/O crates may only be pulled in by adapter crates (ADR-0006).
+deny = [
+  { crate = "rusqlite", wrappers = ["cue-on-store-sqlite"] },
+  { crate = "lofty", wrappers = ["cue-on-fs"] },
+  { crate = "notify", wrappers = ["cue-on-fs"] },
+  { crate = "trash", wrappers = ["cue-on-fs"] },
+  { crate = "beat-this", wrappers = ["cue-on-fs"] },
+  { crate = "quick-xml", wrappers = ["cue-on-rekordbox-xml"] },
+]

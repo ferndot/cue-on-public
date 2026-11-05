@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- synthetic: unknown types, attributes and elements -->
+<DJ_PLAYLISTS Version="1.0.0" FutureRoot="yes">
+  <PRODUCT Name="rekordbox" Version="9.9.9" Company="AlphaTheta"/>
+  <?cue-on-test pi-data?>
+  <COLLECTION Entries="1" Extra="1">
+    <TRACK TrackID="4" Name="Extensions" FutureAttr="keep me" Colour="0xFF007F">
+      <TEMPO Inizio="0.500" Bpm="120.00" Metro="4/4" Battito="1" Future="t"/>
+      <TEMPO Inizio="60.500" Bpm="121.00" Metro="4/4" Battito="1"/>
+      <!-- comment between marks -->
+      <POSITION_MARK Name="fade in" Type="1" Start="1.000" Num="-1"/>
+      <POSITION_MARK Name="fade out" Type="2" Start="250.000" Num="-1"/>
+      <POSITION_MARK Name="load" Type="3" Start="0.500" Num="-1"/>
+      <POSITION_MARK Name="cue" Type="0" Start="10.000" Num="0" Red="1" Green="2" Blue="3" Future="x" Order="7"/>
+      <POSITION_MARK Name='single "quoted"' Type="0" Start="20.000" Num="1"/>
+      <POSITION_MARK Name="future" Type="7" Start="30.000" Num="-1" Extra="1"/>
+      <BEATGRID_V2 Foo="bar"><BEAT T="0.5"/></BEATGRID_V2>
+      <![CDATA[ stray cdata ]]>
+    </TRACK>
+  </COLLECTION>
+</DJ_PLAYLISTS>

@@ -1,0 +1,30 @@
+# Rust build output
+target/
+# Keep Cargo.lock tracked (binaries/apps); do not ignore it
+*.rs.bk
+
+# Secrets / local env
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node / dist
+node_modules/
+dist/
+
+# Editor settings
+.idea/
+.vscode/
+.worktrees/
+site/
+__pycache__/
+*.pyc
+.hypothesis/
+.mutmut-cache/
+mutants/
+
+mutants.out*/
+
+apps/cue-on-desktop/gen/

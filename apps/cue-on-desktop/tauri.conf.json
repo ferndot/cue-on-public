@@ -1,0 +1,32 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "CueOn",
+  "version": "0.0.0",
+  "identifier": "app.cue-on.desktop",
+  "build": {
+    "frontendDist": "./frontend/build",
+    "devUrl": "http://localhost:5173",
+    "beforeDevCommand": "pnpm -C frontend dev"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "CueOn",
+        "width": 1100,
+        "height": 720,
+        "decorations": false
+      }
+    ],
+    "security": {
+      "csp": null,
+      "assetProtocol": { "enable": true, "scope": [] }
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "icon": [
+      "icons/icon.ico"
+    ]
+  }
+}
