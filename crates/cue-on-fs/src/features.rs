@@ -1,4 +1,4 @@
-//! `FeaturePort` adapter: key, energy and waveform from one decode, in pure Rust (ADR-0020).
+//! `FeaturePort` adapter: key, energy and waveform from one decode, in pure Rust (ADR-0018).
 use crate::genre::{self, GenreModel};
 use beat_this::load_audio;
 use cue_on_app::{FeaturePort, Features};

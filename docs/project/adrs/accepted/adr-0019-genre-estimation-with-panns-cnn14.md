@@ -1,4 +1,4 @@
-# ADR-0021: Genre estimation with PANNs CNN14
+# ADR-0019: Genre estimation with PANNs CNN14
 
 ## Status
 
@@ -17,12 +17,12 @@ The library shows no genre for tracks. PANNs CNN14, an AudioSet tagger, is used 
 - The scores are mapped to House, Techno, Drum and Bass, Hip Hop, Rock, Pop, Electronic and Other by one table in `crates/cue-on-fs/src/genre.rs`, which names the source label on each line. For each CueOn genre, the strongest source label counts. A specific genre beats Electronic when it reaches half of the best score. Below 0.05, the result is Other.
 - The result is stored as `GenreAnalyzed {path, genre, confidence, analyzer: "panns-cnn14 1"}`.
 - The ONNX file is not in git. It is read from `CUE_ON_MODELS` or `<app data>/models` as `cnn14.onnx`. Without it, the genre part of each track fails. Other features are unaffected, and genre is retried on the next run.
-- The weights are downloaded on first run (ADR-0022).
+- The weights are downloaded on first run (ADR-0020).
 
 ## Alternatives considered
 
 - Essentia's genre models: not used.
-- Shipping the model in the installer: about 323 MB. First-run download is used instead (ADR-0022).
+- Shipping the model in the installer: about 323 MB. First-run download is used instead (ADR-0020).
 
 ## Consequences
 

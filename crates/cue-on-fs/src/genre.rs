@@ -1,4 +1,4 @@
-//! Genre from PANNs CNN14 (AudioSet tagger, ONNX, rten backend), mapped to a small CueOn set (ADR-0021).
+//! Genre from PANNs CNN14 (AudioSet tagger, ONNX, rten backend), mapped to a small CueOn set (ADR-0019).
 use crate::features::fft;
 use beat_this::{Model, RtenRuntime, Runtime, Tensor, load_audio};
 use std::f32::consts::PI;
@@ -90,7 +90,7 @@ pub struct GenreModel {
 }
 
 impl GenreModel {
-    /// `cnn14.onnx` is read from `models_dir` (not in git, ADR-0021).
+    /// `cnn14.onnx` is read from `models_dir` (not in git, ADR-0019).
     pub fn new(models_dir: PathBuf) -> Self {
         Self {
             models_dir,

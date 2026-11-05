@@ -1,4 +1,4 @@
-# ADR-0023: Mixed In Key tag import adapter
+# ADR-0021: Mixed In Key tag import adapter
 
 ## Status
 
@@ -14,9 +14,9 @@ MIK writes to placements chosen by the user: key, tempo and energy into a custom
 
 ## Decision
 
-- A vendor-import adapter reads key, energy and BPM from file tags through lofty (ADR-0013). It sits in the adapter layer, not in the domain or application layers (ADR-0003).
+- A vendor-import adapter reads key, energy and BPM from file tags through lofty (ADR-0012). It sits in the adapter layer, not in the domain or application layers (ADR-0003).
 - Field mapping: read the Initial Key field, then the comment, then the title, according to the placement the user set. Camelot keys are accepted in those fields. Exact frame names are confirmed against test files written by MIK, not assumed.
-- Key and energy are features, so the adapter sits behind the `FeaturePort` (ADR-0020), not the analysis port. `Features` gains optional `key_analyzer` and `energy_analyzer` fields, so each part names its own source. The MIK reader is wrapped as `TagFirst`, which prefers MIK's key and energy and records them under "mik-tags 1".
+- Key and energy are features, so the adapter sits behind the `FeaturePort` (ADR-0018), not the analysis port. `Features` gains optional `key_analyzer` and `energy_analyzer` fields, so each part names its own source. The MIK reader is wrapped as `TagFirst`, which prefers MIK's key and energy and records them under "mik-tags 1".
 - Where MIK values are present, they are preferred over CueOn's own DSP estimates. Where they are absent, the DSP estimates are kept.
 - The adapter writes nothing to audio files.
 
@@ -36,4 +36,4 @@ MIK writes to placements chosen by the user: key, tempo and energy into a custom
 
 - The adapter lives in `crates/cue-on-fs`, or in a new adapter crate. It depends on the feature port, never the reverse.
 - Tests use fixture files tagged by MIK. The mapping rules are pinned by those tests.
-- No write path to audio files is added by this ADR. The safety model (ADR-0012) is unaffected.
+- No write path to audio files is added by this ADR. The safety model (ADR-0011) is unaffected.

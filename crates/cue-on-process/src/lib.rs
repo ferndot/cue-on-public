@@ -1,4 +1,4 @@
-//! Driven adapter: RunningAppProbe over sysinfo (ADR-0012). Process names are adapter data.
+//! Driven adapter: RunningAppProbe over sysinfo (ADR-0011). Process names are adapter data.
 use cue_on_app::RunningAppProbe;
 use sysinfo::{ProcessRefreshKind, ProcessesToUpdate, System};
 

@@ -62,7 +62,7 @@ pub enum Event {
         version: u32,
         markers: Vec<Marker>,
     },
-    /// A file written for a DJ app (ADR-0012). `backup` is the copy taken before the write.
+    /// A file written for a DJ app (ADR-0011). `backup` is the copy taken before the write.
     WriteApplied {
         target: String,
         app: String,

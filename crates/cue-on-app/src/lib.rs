@@ -138,7 +138,7 @@ pub struct ImportReport {
 }
 
 // shortcut: a track already in the library is left untouched (its markers are not merged);
-// upgrade when re-import / conflict policy (ADR-0012) is designed.
+// upgrade when re-import / conflict policy (ADR-0011) is designed.
 pub fn import_markers(
     store: &mut dyn EventStore,
     source: &dyn MarkerSource,
@@ -226,7 +226,7 @@ pub struct ExportPlaylist {
 pub trait MarkerSink {
     /// Whether the format can carry this marker kind; others go to the loss report.
     fn carries(&self, kind: MarkerKind) -> bool;
-    /// The DJ app that reads this format; its running state guards writes (ADR-0012).
+    /// The DJ app that reads this format; its running state guards writes (ADR-0011).
     fn app(&self) -> &str;
     fn render(
         &self,

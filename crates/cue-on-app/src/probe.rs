@@ -1,4 +1,4 @@
-//! Port: which DJ apps are running (ADR-0012). Adapters name the processes; tests inject a fixed list.
+//! Port: which DJ apps are running (ADR-0011). Adapters name the processes; tests inject a fixed list.
 
 pub trait RunningAppProbe {
     /// Apps (named as sinks name them) with at least one running process.

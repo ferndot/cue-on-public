@@ -22,7 +22,7 @@ Analysis results are recorded as events that name the analyzer and its version. 
 
 ## Consequences
 
-- The first adapter is beat-this (ADR-0018).
+- The first adapter is beat-this (ADR-0017).
 - Further analyzers can be added without changing the domain.
 
 ## Enforcement

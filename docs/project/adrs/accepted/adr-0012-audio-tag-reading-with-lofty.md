@@ -1,4 +1,4 @@
-# ADR-0013: Audio tag reading with lofty
+# ADR-0012: Audio tag reading with lofty
 
 ## Status
 
@@ -21,7 +21,7 @@ Use `lofty` in the `cue-on-fs` adapter only, behind the `FolderScanner` port. Th
 
 ## Consequences
 
-- One dependency covers every format in the MVP and later tag writing (ADR-0012).
+- One dependency covers every format in the MVP and later tag writing (ADR-0011).
 - The `lofty` version is pinned by `Cargo.lock`. A major version bump is an adapter-only change.
 - Behaviour on malformed or very large files is not yet tested.
 

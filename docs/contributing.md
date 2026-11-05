@@ -23,7 +23,7 @@ cargo test --workspace --exclude cue-on-desktop
 cargo check --workspace --exclude cue-on-desktop --all-targets
 ```
 
-Dependencies are checked against the license policy in `deny.toml`. GPL and AGPL dependencies are not accepted in the core.
+Dependencies are checked against the rules in `deny.toml`.
 
 ## Documentation
 

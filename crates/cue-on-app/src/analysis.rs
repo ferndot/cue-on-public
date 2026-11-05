@@ -1,4 +1,4 @@
-//! Beat-grid and feature analysis behind `AnalysisPort` and `FeaturePort` (ADR-0009, ADR-0020).
+//! Beat-grid and feature analysis behind `AnalysisPort` and `FeaturePort` (ADR-0009, ADR-0018).
 //! Each track is analysed one step at a time; a step is skipped when its result is already stored.
 use crate::{EventStore, append_event, load_library};
 use cue_on_domain::grid::Grid;
@@ -88,7 +88,7 @@ pub fn analyze_grid(
 pub struct Features {
     pub key: Result<String, String>,
     pub energy: Result<u8, String>,
-    /// Source of `key` when it is not the port itself (for example vendor tags, ADR-0023).
+    /// Source of `key` when it is not the port itself (for example vendor tags, ADR-0021).
     pub key_analyzer: Option<String>,
     /// Source of `energy` when it is not the port itself.
     pub energy_analyzer: Option<String>,
@@ -98,7 +98,7 @@ pub struct Features {
     pub waveform: Result<Vec<i8>, String>,
 }
 
-/// Port: key, energy, genre and waveform from a track's audio. Adapters decode once (ADR-0009, ADR-0020).
+/// Port: key, energy, genre and waveform from a track's audio. Adapters decode once (ADR-0009, ADR-0018).
 pub trait FeaturePort {
     fn name(&self) -> &str;
     fn features(&self, path: &str) -> Features;

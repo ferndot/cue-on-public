@@ -1,4 +1,4 @@
-# ADR-0012: Safety model for writes to DJ software
+# ADR-0011: Safety model for writes to DJ software
 
 ## Status
 

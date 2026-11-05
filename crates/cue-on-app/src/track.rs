@@ -1,4 +1,4 @@
-//! Track actions: hide from CueOn, or move the audio file to the trash (ADR-0017).
+//! Track actions: hide from CueOn, or move the audio file to the trash (ADR-0016).
 use crate::{EventStore, Trash, append_event, load_library};
 use cue_on_domain::library::Event;
 use std::path::Path;

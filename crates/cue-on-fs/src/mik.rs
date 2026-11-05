@@ -1,4 +1,4 @@
-//! Reads key and energy that Mixed In Key wrote into a file's tags (ADR-0023, documented layout only).
+//! Reads key and energy that Mixed In Key wrote into a file's tags (ADR-0021, documented layout only).
 use cue_on_app::{FeaturePort, Features};
 use lofty::file::TaggedFileExt;
 use lofty::tag::{Accessor, ItemKey};
@@ -15,7 +15,7 @@ pub struct MikFacts {
 
 pub const MIK_ANALYZER: &str = "mik-tags 1";
 
-/// Prefers MIK's key and energy from tags over the wrapped port's estimates (ADR-0023).
+/// Prefers MIK's key and energy from tags over the wrapped port's estimates (ADR-0021).
 pub struct TagFirst<P>(pub P);
 
 impl<P: FeaturePort> FeaturePort for TagFirst<P> {

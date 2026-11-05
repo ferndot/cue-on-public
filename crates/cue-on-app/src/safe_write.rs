@@ -27,7 +27,7 @@ pub struct SafeWriter<'a> {
 
 impl SafeWriter<'_> {
     /// Refuses when `target` exists and `app` runs; `verb` completes "Close <app> before <verb>".
-    /// A new target is written without the guard (ADR-0012). Otherwise backs up the old file,
+    /// A new target is written without the guard (ADR-0011). Otherwise backs up the old file,
     /// replaces it atomically and reads the result back.
     pub fn write(
         &self,

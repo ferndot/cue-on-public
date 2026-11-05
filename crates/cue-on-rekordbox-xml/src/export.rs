@@ -1,4 +1,4 @@
-//! Driven adapter: MarkerSink over Rekordbox XML, written with quick-xml (ADR-0014).
+//! Driven adapter: MarkerSink over Rekordbox XML, written with quick-xml (ADR-0013).
 use crate::{RekordboxXml, time};
 use cue_on_app::{ExportPlaylist, ExportTrack, MarkerSink};
 use cue_on_domain::marker::{Marker, MarkerKind, Position};

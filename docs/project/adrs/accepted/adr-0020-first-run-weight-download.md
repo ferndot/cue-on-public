@@ -1,15 +1,15 @@
-# ADR-0022: First-run download of analysis weights
+# ADR-0020: First-run download of analysis weights
 
 ## Status
 
 Accepted
 
 - Date: 2026-11-01
-- Supersedes (in part): ADR-0018, which required the weights to be copied in by hand.
+- Supersedes (in part): ADR-0017, which required the weights to be copied in by hand.
 
 ## Context
 
-ADR-0018 requires the analysis model weights to be copied into `<app data>/models` by hand. Without them, every track fails analysis silently. Users should not have to find and copy model files. Downloading on first run keeps the installer small and keeps large model files out of git.
+ADR-0017 requires the analysis model weights to be copied into `<app data>/models` by hand. Without them, every track fails analysis silently. Users should not have to find and copy model files. Downloading on first run keeps the installer small and keeps large model files out of git.
 
 ## Decision
 
@@ -23,7 +23,7 @@ ADR-0018 requires the analysis model weights to be copied into `<app data>/model
 ## Alternatives considered
 
 - Bundling the weights in the installer: about 84 MB larger, and the files need a build-time source outside git.
-- Manual copy, as in ADR-0018: silent failure and a poor first run.
+- Manual copy, as in ADR-0017: silent failure and a poor first run.
 
 ## Consequences
 

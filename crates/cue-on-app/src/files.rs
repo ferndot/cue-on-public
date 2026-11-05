@@ -1,4 +1,4 @@
-//! Port: file access for writes that must be backed up (ADR-0012). Adapters live in cue-on-fs.
+//! Port: file access for writes that must be backed up (ADR-0011). Adapters live in cue-on-fs.
 use std::path::Path;
 
 pub trait FileStore {

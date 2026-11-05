@@ -1,4 +1,4 @@
-# ADR-0016: Folder watching with notify
+# ADR-0015: Folder watching with notify
 
 ## Status
 
@@ -8,7 +8,7 @@ Accepted
 
 ## Context
 
-Source folders (ADR-0015) should reflect audio files that are added, changed or removed on disk, without a manual refresh.
+Source folders (ADR-0014) should reflect audio files that are added, changed or removed on disk, without a manual refresh.
 
 ## Decision
 
@@ -23,7 +23,7 @@ Source folders (ADR-0015) should reflect audio files that are added, changed or 
 ## Consequences
 
 - Watching is recursive and OS-backed (ReadDirectoryChanges, FSEvents, inotify).
-- A re-read only adds tracks. Removing a file from disk does not remove its track; see ADR-0017 for hiding and deletion.
+- A re-read only adds tracks. Removing a file from disk does not remove its track; see ADR-0016 for hiding and deletion.
 - Network drives and some cloud-synced folders may not deliver events. Startup and adding a folder still re-read it.
 - Behaviour on macOS, on Linux and in very large folders is not yet verified.
 

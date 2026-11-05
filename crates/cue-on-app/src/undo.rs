@@ -1,4 +1,4 @@
-//! `cue-on undo`: restores the last applied write from its backup and records WriteUndone (ADR-0012).
+//! `cue-on undo`: restores the last applied write from its backup and records WriteUndone (ADR-0011).
 use crate::{EventStore, SafeWriter, append_event, safe_write::sha256};
 use cue_on_domain::library::Event;
 use std::path::{Path, PathBuf};

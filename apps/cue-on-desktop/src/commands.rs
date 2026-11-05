@@ -354,7 +354,7 @@ pub fn hide_tracks(state: State<AppState>, paths: Vec<String>, hidden: bool) -> 
     ops::set_hidden(&mut *state.lock()?, &paths, hidden)
 }
 
-/// Moves the files to the system trash and forgets the tracks (ADR-0017).
+/// Moves the files to the system trash and forgets the tracks (ADR-0016).
 #[tauri::command]
 pub fn delete_tracks(state: State<AppState>, paths: Vec<String>) -> Result<(), String> {
     ops::delete_tracks(&mut *state.lock()?, &SystemTrash, &paths)

@@ -1,4 +1,4 @@
-//! `AnalysisPort` adapter: beat-this (rten backend) decodes with symphonia and finds beats (ADR-0018).
+//! `AnalysisPort` adapter: beat-this (rten backend) decodes with symphonia and finds beats (ADR-0017).
 use beat_this::{BeatThis, RtenRuntime, Runtime};
 use cue_on_app::AnalysisPort;
 use cue_on_domain::grid::Grid;

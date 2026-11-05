@@ -85,7 +85,7 @@ export const onAnalysisProgress = async (handler: (e: AnalysisEvent) => void) =>
   await call('plugin:event|listen', { event: 'analysis-progress', target: { kind: 'Any' }, handler: id });
 };
 
-// Analysis weights (ADR-0022): names still missing, a background download, and its progress.
+// Analysis weights (ADR-0020): names still missing, a background download, and its progress.
 export interface WeightProgress { file: string; received: number; total: number | null }
 export const missingWeights = () => call<string[]>('missing_weights');
 export const downloadWeights = () => call<void>('download_weights');

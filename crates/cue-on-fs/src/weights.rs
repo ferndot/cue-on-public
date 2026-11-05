@@ -1,4 +1,4 @@
-//! First-run download of the analysis weights (ADR-0022).
+//! First-run download of the analysis weights (ADR-0020).
 //!
 //! Each file is fetched over HTTPS into a `.part` file, hashed while it streams, and only renamed
 //! into place once its SHA-256 matches the pinned value. A mismatch leaves nothing behind.

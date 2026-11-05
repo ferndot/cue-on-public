@@ -46,7 +46,7 @@ import { addSource, readSources, saveSources } from './sources';
   const busyPaths = $derived(cueing ? new Set([...analysing, ...cueing.paths]) : analysing);
   let exportOpen = $state(false);
   let playlistExportOpen = $state(false);
-  // Analysis weights (ADR-0022): offered once per launch, then noted in the library.
+  // Analysis weights (ADR-0020): offered once per launch, then noted in the library.
   let weightsMissing = $state<string[]>([]);
   let weightsDismissed = $state(false);
   let weightProgress = $state<api.WeightProgress | null>(null);
